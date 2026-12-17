@@ -1,6 +1,6 @@
 {
-  "alive": "2026-12-16T22:17:45Z",
+  "alive": "2026-12-17T01:12:40Z",
   "note": "Written daily by the STVN - SDIdelay Plus licence server. If this date is 45 days old, the failsafe unlock is published.",
-  "server": "3.33.0",
-  "unix": 1797459465
+  "server": "3.34.0",
+  "unix": 1797469960
 }
